@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo Application</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">STAY ORGANIZED</p>
+        <h1>My Todo List</h1>
+        <p class="subtitle">Organize your tasks and stay productive!</p>
+      </div>
+      <span class="task-count">5 tasks</span>
+    </header>
+    <section class="panel">
+      <h2>Add New Task</h2>
+      <form class="task-form">
+        <div class="field">
+          <label for="task-title">Task title</label>
+          <input id="task-title" type="text" placeholder="What needs to be done?" required>
+        </div>
+        <div class="field">
+          <label for="due-date">Due date</label>
+          <input id="due-date" type="date" required>
+        </div>
+        <div class="field">
+          <label for="priority">Priority</label>
+          <select id="priority" required>
+            <option value="">Select priority</option>
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <button type="submit" class="add-btn">+ Add Task</button>
+      </form>
+    </section>
+    <section class="task-section">
+      <div class="section-heading">
+        <h2>My Tasks</h2>
+        <nav class="filters" aria-label="Task filters">
+          <button type="button" class="filter-btn active">All</button>
+          <button type="button" class="filter-btn">Active</button>
+          <button type="button" class="filter-btn">Completed</button>
+        </nav>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Done</th><th>Task title</th><th>Priority</th><th>Due date</th><th>Actions</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><input type="checkbox" aria-label="Complete HTML assignment"></td>
+              <td class="task-title">Complete HTML Assignment</td>
+              <td><span class="priority high">High</span></td>
+              <td>Dec 28, 2026</td>
+              <td class="actions"><button class="edit-btn" type="button">Edit</button><button class="delete-btn" type="button">Delete</button></td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" aria-label="Prepare project presentation"></td>
+              <td class="task-title">Prepare Project Presentation</td>
+              <td><span class="priority high">High</span></td>
+              <td>Dec 29, 2026</td>
+              <td class="actions"><button class="edit-btn" type="button">Edit</button><button class="delete-btn" type="button">Delete</button></td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" aria-label="Read JavaScript tutorial"></td>
+              <td class="task-title">Read JavaScript Tutorial</td>
+              <td><span class="priority medium">Medium</span></td>
+              <td>Dec 30, 2026</td>
+              <td class="actions"><button class="edit-btn" type="button">Edit</button><button class="delete-btn" type="button">Delete</button></td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" aria-label="Organize study notes"></td>
+              <td class="task-title">Organize Study Notes</td>
+              <td><span class="priority low">Low</span></td>
+              <td>Jan 2, 2027</td>
+              <td class="actions"><button class="edit-btn" type="button">Edit</button><button class="delete-btn" type="button">Delete</button></td>
+            </tr>
+            <tr class="completed">
+              <td><input type="checkbox" checked aria-label="Submit database assignment"></td>
+              <td class="task-title">Submit Database Assignment</td>
+              <td><span class="priority medium">Medium</span></td>
+              <td>Dec 26, 2026</td>
+              <td class="actions"><button class="edit-btn" type="button">Edit</button><button class="delete-btn" type="button">Delete</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
